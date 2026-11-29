@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoTrack</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+
+<body class="bg-[#edf7e8] text-gray-900">
+    <!--navbar-->
+    <div id="navbar"></div>
+
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <!--Left side   -->
+            <div>
+                <!--Badge-->
+                <div
+                    class="inline-flex items-center gap-2 bg-green-50 text-green-700 px-4 py-2 rounded-full text-sm font-medium">
+                    <span class="w-2 h-2 bg-green-600 rounded-full"></span>
+                    Environmental awareness, made simple and make a difference in society
+                </div>
+                <h1 class="mt-6 text-4xl md:text-5xl font bold leading-tight text-[#17251C]">
+                    Your guide to
+                    <span class="text-[#16A34A]">Smarter</span>
+                    Recycling
+                </h1>
+                <p class="mt-5 max-w-xl text-[#647067] text-base leading-relaxed">
+                    Discover exactly how to dispose of everyday items. Learn where different materials belong and make
+                    smarter choices for a cleaner environment.
+                </p>
+                <div class="mt-7 flex items-center gap-4">
+                    <a href="Pages/eco-resources.html"
+                        class="inline-flex items-center gap-2 bg-[#16A34A] text-white px-6 py-3 rounded-full font-semibold hover:bg-[#166534] transition">
+                        Explore Waste
+                        <span class="material-symbols-outlined text-[17px]" data-icon="arrow_forward">
+                            arrow_forward
+                        </span>
+                    </a>
+                    <a href="Pages/about.html"
+                        class="inline-flex items-center border border-[#A7C9B0] text-[#166534] px-6 py-3 rounded-full font-semibold hover:bg-green-50 transition">
+                        Learn more
+                    </a>
+                </div>
+            </div>
+            <!--right side-->
+            <div class="relative">
+                <img src="Assets/Images/Recycle.jpg" alt="recycling_center"
+                    class="w=full h-[390px] object-cover rounded-3xl">
+                <!--community impact card-->
+                <div class="absolute bottom-5 left-5 bg-white shadow-lg rounded-2xl px-5 py-4 flex items-center gap-4">
+                    <!--green icon-->
+                    <div class="w-10 h-10 rounded-full bg-green-400 flex items-center justify-center">
+                        <!--icon-->
+                        <span class="material-symbols-outlined text-white">
+                            recycling
+                        </span>
+                    </div>
+                    <!--Text-->
+                    <div>
+                        <p class="text-xs text-gray-500">
+                            Community impact
+                        </p>
+                        <p class="font-bold text-gray-600">
+                            2.4M Items Sorted
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--search section-->
+    <section class="max-w-3xl mx auto px-4 py-8 text-center">
+        <!--heading-->
+        <h2 class="text-3xl font-semibold text-gray-900">
+            What do you want to dispose of?
+        </h2>
+        <!--search bar-->
+        <div class="mt-6 bg-white rounded-full shadow-sm p-2 flex items-center ">
+            <!--search-icon-->
+            <span class="material-symbols-outlined">
+                search
+            </span>
+            <!--input-->
+            <input type="text" placeholder=" e.g., Coffee cup, batteries, pizza box...."
+                class="flex-1 px-3 py-2 outline-none bg-transparent text-sm text-gray-700 placeholder:text-gray-400">
+
+            <!--search button-->
+
+            <button
+                class="bg-green-500 text-white px-6 py-3 rounded-full text-sm font-meduim hover:bg-green-700 animate-ping">
+                Search
+            </button>
+        </div>
+        <!--popular section-->
+        <div class="mt-5 flex items-center justify-center gap-2 flex-wrap text-sm">
+            <span class="text-gray-500">
+                Popular:
+            </span>
+            <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full">
+                Pizza boxes
+            </span>
+            <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full">
+                Battries
+            </span>
+            <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full">
+                Light bulbs
+            </span>
+
+        </div>
+    </section>
+    <!--category section-->
+    <section class="bg-[#edf7e8] py-14">
+        <div class="max-w-7xl mx-auto px-6">
+            <!--section heading-->
+            <div class="flex items-end justify-between mb-8">
+                <div>
+                    <h2 class="text-3xl font-bold-gray-800">
+                        Browse By Category
+                    </h2>
+                    <p class="mt-2 text-gray-600">
+                        Explore guidelines for specific material types to ensure proper processing.
+
+                    </p>
+
+                </div>
+                <!--view all-->
+                <a href="pages/categories.html"
+                    class="hidden md:block text-green-700 text-sm font-medium hover:text-green-800">
+                    View All Categories
+                    <span class="material-symbols-outlined">
+                        arrow_forward
+                    </span>
+                </a>
+            </div>
+            <!--category cards-->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!--card 1 plastic-->
+                <div class="bg-white rounded-xl p-6 min-h-[170px] ">
+
+                    <div class="flex items-start justify-between">
+
+                        <div class="w-10 h-10
+                                bg-green-100
+                                rounded-full
+                                flex items-center justify-center
+                                text-green-600">
+                            <span class="material-symbols-outlined">
+                                water_drop
+                            </span>
+                        </div>
+
+                        <span class="bg-gray-100 text-gray-600 text-xs px-3 py-1 rounded-full">
+                            Types 1-7
+                        </span>
+                    </div>
+                    <h3 class="mt-7 text-lg font-semibold">
+                        Plastic
+                    </h3>
+                    <p class="mt-2 text-sm text-gray-500">
+                        Containers, bottles, and packaging. Learn which numbers belong in the bin.
+                    </p>
+                </div>
+                <!--card 2 paper-->
+                <div class="bg-white rounded-xl p-6 min-h-[170px]">
+                    <div class="w-10 h-10 bg-yellow-200 rounded-full flex items-center justify-center text-yellow-600">
+
+                        <span class="material-symbols-outlined">
+                            description
+                        </span>
+                    </div>
+                    <h3 class="mt-7 text-lg font-semibold">
+                        Paper
+                    </h3>
+                    <p class="mt-2 text-sm text-gray-500">
+                        Mail, boxes, and newspapers.
+                        Ensure they are clean and dry before recycling.
+                    </p>
+                </div>
+                <!--card 3 glass-->
+                <div class="bg-white rounded-xl p-6 min-h-[170px]">
+
+                    <div class="w-10 h-10
+                            bg-blue-100
+                            rounded-full
+                            flex items-center justify-center
+                            text-blue-600">
+
+                        <span class="material-symbols-outlined">
+                            local_drink
+                        </span>
+
+                    </div>
+
+                    <h3 class="mt-7 text-lg font-semibold">
+                        Glass
+                    </h3>
+
+                    <p class="mt-2 text-sm text-gray-500">
+                        Jars and bottles of all colors.
+                        Remove lids and rinse lightly.
+                    </p>
+
+                </div>
+
+                <!--card 4 organic waste-->
+                <div class="bg-white rounded-xl p-6 min-h-[170px]">
+
+                    <div class="flex items-start justify-between">
+
+                        <div class="w-10 h-10
+                                bg-green-100
+                                rounded-full
+                                flex items-center justify-center
+                                text-green-600">
+
+                            <span class="material-symbols-outlined">
+                                compost
+                            </span>
+
+                        </div>
+
+                        <span class="bg-green-600
+                                 text-white
+                                 text-xs
+                                 px-3 py-1
+                                 rounded-full">
+
+                            Compostable
+
+                        </span>
+
+                    </div>
+
+                    <h3 class="mt-7 text-lg font-semibold">
+                        Organic Waste
+                    </h3>
+
+                    <p class="mt-2 text-sm text-gray-500">
+                        Food scraps and yard trimmings for your
+                        green bin or compost pile.
+                    </p>
+                </div>
+                <!--card 5 metal-->
+                <div class="bg-white rounded-xl p-6 min-h-[170px]">
+                    <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-600">
+                        <span class="material-symbols-outlined">
+                            deployed_code
+                        </span>
+                    </div>
+                    <h3 class="mt-2 text-lg font-semibold">
+                        Metal
+                    </h3>
+                    <p class="mt-2 text-sm text-gray-500">
+                        Aluminum cans, foil, and steel containers.Higly infinitely recyclable.
+                    </p>
+                </div>
+                <!--card 6 E-waste-->
+                <div class="bg-white rounded-xl p-6 min-h-[170px]">
+
+                    <div class="flex items-start justify-between">
+
+                        <div class="w-10 h-10
+                                bg-red-100
+                                rounded-full
+                                flex items-center justify-center
+                                text-red-500">
+
+                            <span class="material-symbols-outlined">
+                                devices
+                            </span>
+
+                        </div>
+
+                        <span class="bg-red-100
+                                 text-red-600
+                                 text-xs
+                                 px-3 py-1
+                                 rounded-full">
+
+                            Special Drop-off
+
+                        </span>
+
+                    </div>
+
+                    <h3 class="mt-7 text-lg font-semibold">
+                        E-Waste
+                    </h3>
+
+                    <p class="mt-2 text-sm text-gray-500">
+                        Electronics, batteries, and cords require
+                        specialized processing centers.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <div class="w-full bg-white px-10 py-10"></div>
+    <footer class="bg-[#edf7e8] border-t border-green-100 py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10">
+                <!--EcoTrack info-->
+                <div>
+                    <h2 class="text-xl font-bold text-green-800">
+                        <span class="material-symbols-outlined">
+                            eco
+
+                        </span>
+                        <span class="text-xl font-bold text-[#17251C]">
+                            EcoTrack
+                        </span>
+                    </h2>
+
+                    <p class="mt-4 text-sm text-gray-600 max-w-xs">
+                        Empowering sustainable choices through clear,
+                        accurate recycling information.
+                    </p>
+
+                    <p class="mt-6 text-xs text-gray-500">
+                        © 2026 EcoTrack. All rights reserved.
+                    </p>
+
+                </div>
+
+
+                <!-- Quick Links -->
+                <div>
+
+                    <h3 class="font-semibold text-sm text-gray-900">
+                        Quick Links
+                    </h3>
+
+                    <div class="mt-4 space-y-3 text-sm text-gray-600">
+
+                        <a href="index.html" class="block hover:text-green-700">
+                            Home
+                        </a>
+
+                        <a href="Pages/explore-waste.html" class="block hover:text-green-700">
+                            Explore Waste
+                        </a>
+
+                        <a href="Pages/my-eco-track.html" class="block hover:text-green-700">
+                            My EcoTrack
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Resources -->
+                <div>
+
+                    <h3 class="font-semibold text-sm text-gray-900">
+                        Resources
+                    </h3>
+
+                    <div class="mt-4 space-y-3 text-sm text-gray-600">
+
+                        <a href="#" class="block hover:text-green-700">
+                            Recycling Guide
+                        </a>
+
+                        <a href="#" class="block hover:text-green-700">
+                            Community Stats
+                        </a>
+
+                        <a href="Pages/eco-resources.html" class="block hover:text-green-700">
+                            Eco Resources
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Legal -->
+                <div>
+
+                    <h3 class="font-semibold text-sm text-gray-900">
+                        Legal
+                    </h3>
+
+                    <div class="mt-4 space-y-3 text-sm text-gray-600">
+
+                        <a href="#" class="block hover:text-green-700">
+                            Privacy Policy
+                        </a>
+
+                        <a href="#" class="block hover:text-green-700">
+                            Terms of Service
+                        </a>
+
+                        <a href="Pages/contact.html" class="block hover:text-green-700">
+                            Contact Us
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+    <script src="./scripts/navbar.js"></script>
+    <script src="./scripts/home.js"></script>
+</body>
+
+</html>

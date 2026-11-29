@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Waste</title>
+    <link rel="stylesheet" href="../src/output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+
+<body class="bg-[#edf7e8] text-gray-900">
+    <!--navbar-->
+    <div id="navbar"></div>
+
+    <!-- ============================================
+     MAIN EXPLORE WASTE SECTION
+    ============================================= -->
+
+    <section class="px-6 py-10 sm:px-8 md:px-10 lg:px-12">
+
+        <!-- ============================================
+         PAGE TITLE
+        ============================================= -->
+
+        <h1 class="text-[46px] font-bold leading-[1.1] sm:text-5xl">
+            Explore & Classify Waste
+        </h1>
+
+
+        <!-- ============================================
+         SEARCH BAR
+        ============================================= -->
+
+        <div class="w-full max-w-[650px] mt-7">
+
+            <div class="flex items-center bg-[#dfe8da] px-4 py-3.5 rounded-xl border border-[#c8d1c2]">
+
+                <span class="material-symbols-outlined mr-3 text-[#176b35] text-[22px] shrink-0">
+                    search
+                </span>
+
+                <input id="searchInput" type="text" placeholder="Search for items to recycle (e.g. 'Coffee Cup')"
+                    class="w-full bg-transparent text-base outline-none placeholder:text-gray-500">
+
+            </div>
+
+        </div>
+
+
+        <!-- ============================================
+         FILTER BUTTONS
+        ============================================= -->
+
+        <div class="flex flex-wrap gap-3 mt-7">
+
+            <!-- ALL -->
+            <button data-category-filter="all"
+                class="px-4 py-2 rounded-full font-medium text-sm text-white bg-[#087f35]">
+                All
+            </button>
+
+
+            <!-- RECYCLABLE -->
+            <button data-category-filter="recyclable"
+                class="px-4 py-2 rounded-full border border-[#c5ccbd] bg-transparent text-sm">
+                Recyclable
+            </button>
+
+
+            <!-- COMPOSTABLE -->
+            <button data-category-filter="compostable"
+                class="px-4 py-2 rounded-full border border-[#c5ccbd] bg-transparent text-sm">
+                Compostable
+            </button>
+
+
+            <!-- HAZARDOUS -->
+            <button data-category-filter="hazardous"
+                class="px-4 py-2 rounded-full border border-[#c5ccbd] bg-transparent text-sm">
+                Hazardous
+            </button>
+
+
+            <!-- E-WASTE -->
+            <button data-category-filter="e-waste"
+                class="px-4 py-2 rounded-full border border-[#c5ccbd] bg-transparent text-sm">
+                E-waste
+            </button>
+
+        </div>
+
+
+        <!-- ============================================
+         CONTENT AREA
+         LEFT = CARDS
+         RIGHT = DETAILS BOX
+        ============================================= -->
+
+        <div
+            class="content-area mt-9 grid gap-6 items-start grid-cols-1 min-[901px]:max-[1199px]:grid-cols-[minmax(0,1fr)_320px] min-[901px]:max-[1199px]:gap-[18px] min-[1200px]:grid-cols-[minmax(0,1fr)_380px]">
+
+
+            <!-- ========================================
+             LEFT SIDE: WASTE CARDS
+            ========================================= -->
+
+            <div
+                class="cards-area grid gap-5 min-w-0 grid-cols-1 min-[601px]:grid-cols-2 min-[601px]:max-[1199px]:gap-[15px] min-[1200px]:grid-cols-3">
+
+
+                <!-- ====================================
+                 CARD 1: PLASTIC BOTTLE
+                ===================================== -->
+
+                <div class="w-full min-h-[326px] bg-white rounded-xl p-6 border-2 border-[#124a2a]"
+                    data-category="recyclable">
+
+                    <div class="w-full h-[124px] rounded-lg overflow-hidden bg-[#e8f5e9]">
+
+                        <img src="../Assets/Images/waste 1.jpg" alt="Plastic Bottle"
+                            class="w-full h-full object-contain p-2 rounded-lg">
+
+                    </div>
+
+
+                    <div class="flex items-center justify-between mt-3.5">
+
+                        <h3 class="text-xl font-semibold">
+                            Plastic Bottle
+                        </h3>
+
+                        <span class="material-symbols-outlined text-green-700">
+                            recycling
+                        </span>
+
+                    </div>
+
+
+                    <p class="text-xs font-medium mt-1">
+                        PET 1
+                    </p>
+
+
+                    <span class="inline-block mt-2 px-3 py-1 rounded-full bg-[#a7f3b8] text-[#267344] text-xs">
+                        Recyclable
+                    </span>
+
+
+                    <hr class="mt-3.5 border-t border-gray-200">
+
+
+                    <p class="mt-2.5 text-sm text-gray-600">
+                        Empty liquids and crush before recycling.
+                    </p>
+
+                </div>
+
+
+                <!-- ====================================
+                 CARD 2: MIXED PAPER
+                ===================================== -->
+
+                <div class="w-full min-h-[326px] bg-white rounded-xl p-6 border border-gray-300"
+                    data-category="recyclable">
+
+                    <div class="w-full h-[124px] rounded-lg overflow-hidden bg-[#e8f5e9]">
+
+                        <img src="../Assets/Images/waste 2.jpg" alt="Mixed Paper"
+                            class="w-full h-full object-contain p-2 rounded-lg">
+
+                    </div>
+
+
+                    <div class="flex items-center justify-between mt-3.5">
+
+                        <h3 class="text-xl font-semibold">
+                            Mixed Paper
+                        </h3>
+
+                        <span class="material-symbols-outlined text-green-700">
+                            description
+                        </span>
+
+                    </div>
+
+
+                    <p class="text-xs font-medium mt-1">
+                        Paper / Cardboard
+                    </p>
+
+
+                    <span class="inline-block mt-2 px-3 py-1 rounded-full bg-[#a7f3b8] text-[#267344] text-xs">
+                        Recyclable
+                    </span>
+
+
+                    <hr class="mt-3.5 border-t border-gray-200">
+
+                    <p class="mt-2.5 text-sm text-gray-600">
+                        Keep dry. Remove plastic windows.
+                    </p>
+
+                </div>
+
+
+                <!-- ====================================
+                 CARD 3: GLASS BOTTLE
+                ===================================== -->
+
+                <div class="w-full min-h-[326px] bg-white rounded-xl p-6 border border-gray-300"
+                    data-category="recyclable">
+
+                    <div class="w-full h-[124px] rounded-lg overflow-hidden bg-[#e8f5e9]">
+
+                        <img src="../Assets/Images/waste 3.jpg" alt="Glass Bottle"
+                            class="w-full h-full object-contain p-2 rounded-lg">
+
+                    </div>
+
+
+                    <div class="flex items-center justify-between mt-3.5">
+
+                        <h3 class="text-xl font-semibold">
+                            Glass Bottle
+                        </h3>
+
+                        <span class="material-symbols-outlined text-green-700">
+                            liquor
+                        </span>
+
+                    </div>
+
+
+                    <p class="text-xs font-medium mt-1">
+                        Glass
+                    </p>
+
+
+                    <span class="inline-block mt-2 px-3 py-1 rounded-full bg-[#a7f3b8] text-[#267344] text-xs">
+                        Recyclable
+                    </span>
+
+
+                    <hr class="mt-3.5 border-t border-gray-200">
+
+                    <p class="mt-2.5 text-sm text-gray-600">
+                        Rinse lightly. Lids off.
+                    </p>
+
+                </div>
+
+
+                <!-- ====================================
+                 CARD 4: FOOD SCRAPS
+                ===================================== -->
+
+                <div class="w-full min-h-[326px] bg-white rounded-xl p-6 border border-gray-300"
+                    data-category="compostable">
+
+                    <div class="w-full h-[124px] rounded-lg overflow-hidden bg-[#e8f5e9]">
+
+                        <img src="../Assets/Images/waste 4.jpg" alt="Food Scraps"
+                            class="w-full h-full object-contain p-2 rounded-lg">
+
+                    </div>
+
+
+                    <div class="flex items-center justify-between mt-3.5">
+
+                        <h3 class="text-xl font-semibold">
+                            Food Scraps
+                        </h3>
+
+                        <span class="material-symbols-outlined text-green-700">
+                            compost
+                        </span>
+
+                    </div>
+
+
+                    <p class="text-xs font-medium mt-1">
+                        Organic
+                    </p>
+
+
+                    <span class="inline-block mt-2 px-3 py-1 rounded-full bg-[#ccebd7] text-gray-700 text-xs">
+                        Compostable
+                    </span>
+
+
+                    <hr class="mt-3.5 border-t border-gray-200">
+
+                    <p class="mt-2.5 text-sm text-gray-600">
+                        Use certified compostable bags only.
+                    </p>
+
+                </div>
+
+
+                <!-- ====================================
+                 CARD 5: OLD SMARTPHONE
+                ===================================== -->
+
+                <div class="w-full min-h-[326px] bg-white rounded-xl p-6 border border-gray-300"
+                    data-category="e-waste">
+
+                    <div class="w-full h-[124px] rounded-lg overflow-hidden bg-[#e8f5e9]">
+
+                        <img src="../Assets/Images/waste 5.jpg" alt="Old Smartphone"
+                            class="w-full h-full object-contain p-2 rounded-lg">
+
+                    </div>
+
+
+                    <div class="flex items-center justify-between mt-3.5">
+
+                        <h3 class="text-xl font-semibold">
+                            Old Smartphone
+                        </h3>
+
+                        <span class="material-symbols-outlined text-red-700">
+                            smartphone
+                        </span>
+
+                    </div>
+
+
+                    <p class="text-xs font-medium mt-1">
+                        Electronic
+                    </p>
+
+
+                    <span class="inline-block mt-2 px-3 py-1 rounded-full bg-[#f8caca] text-[#963939] text-xs">
+                        E-waste
+                    </span>
+
+
+                    <hr class="mt-3.5 border-t border-gray-200">
+
+                    <p class="mt-2.5 text-sm text-gray-600">
+                        Requires special facility drop-off.
+                    </p>
+
+                </div>
+
+
+                <!-- ====================================
+                 CARD 6: ALUMINUM CAN
+                ===================================== -->
+
+                <div class="w-full min-h-[326px] bg-white rounded-xl p-6 border border-gray-300"
+                    data-category="recyclable">
+
+                    <div class="w-full h-[124px] rounded-lg overflow-hidden bg-[#e8f5e9]">
+
+                        <img src="../Assets/Images/waste 6.jpg" alt="Aluminum Can"
+                            class="w-full h-full object-contain p-2 rounded-lg">
+
+                    </div>
+
+
+                    <div class="flex items-center justify-between mt-3.5">
+
+                        <h3 class="text-xl font-semibold">
+                            Aluminum Can
+                        </h3>
+
+                        <span class="material-symbols-outlined text-green-700">
+                            delete
+                        </span>
+
+                    </div>
+
+
+                    <p class="text-xs font-medium mt-1">
+                        Metal
+                    </p>
+
+
+                    <span class="inline-block mt-2 px-3 py-1 rounded-full bg-[#a7f3b8] text-[#267344] text-xs">
+                        Recyclable
+                    </span>
+
+
+                    <hr class="mt-3.5 border-t border-gray-200">
+
+                    <p class="mt-2.5 text-sm text-gray-600">
+                        Rinse and crush if possible.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ========================================
+             RIGHT SIDE: PLASTIC BOTTLE DETAILS
+            ========================================= -->
+
+            <aside
+                class="w-full min-h-[642px] bg-[#e8f0e4] rounded-xl border border-[#c8d1c2] p-6 sm:p-8 min-[901px]:max-[1199px]:-mt-[100px] min-[1200px]:-mt-[200px]">
+
+                <!-- TITLE -->
+
+                <div class="flex items-start justify-between">
+
+                    <div class="flex items-center gap-4">
+
+                        <div class="w-12 h-12 rounded-full bg-[#079447] flex items-center justify-center text-white">
+                            <span class="material-symbols-outlined">
+                                recycling
+                            </span>
+                        </div>
+
+                        <div>
+
+                            <h2 class="text-2xl font-semibold">
+                                Plastic Bottle
+                            </h2>
+
+                            <p class="text-sm text-gray-600">
+                                PET Type 1 Plastic
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <button class="text-gray-500 text-[26px] bg-transparent border-none">
+                        ×
+                    </button>
+
+                </div>
+
+
+                <!-- RECYCLE STATUS -->
+
+                <div class="inline-flex items-center mt-6 px-4 py-2 rounded-full bg-[#9df1ae] text-[#267344] text-sm">
+
+                    <span class="material-symbols-outlined mr-1 text-sm">
+                        check_circle
+                    </span>
+
+                    Widely Recycled
+
+                </div>
+
+
+                <!-- SORTING INSTRUCTIONS -->
+
+                <h3 class="text-xl font-semibold mt-10 pb-2 border-b border-[#c8d1c2]">
+                    Sorting Instructions
+                </h3>
+
+
+                <!-- INSTRUCTION 1 -->
+
+                <div class="flex gap-4 py-5 border-b border-[#d7ded3]">
+
+                    <span class="material-symbols-outlined text-green-700">
+                        water_drop
+                    </span>
+
+                    <div>
+
+                        <h4 class="font-medium">
+                            Empty contents
+                        </h4>
+
+                        <p class="text-sm text-gray-600 mt-1">
+                            Ensure all liquid is drained. A quick rinse is recommended.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- INSTRUCTION 2 -->
+
+                <div class="flex gap-4 py-5 border-b border-[#d7ded3]">
+
+                    <span class="material-symbols-outlined text-green-700">
+                        compress
+                    </span>
+
+                    <div>
+
+                        <h4 class="font-medium">
+                            Crush bottle
+                        </h4>
+
+                        <p class="text-sm text-gray-600 mt-1">
+                            Squeeze out air to save space in the recycling bin.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- INSTRUCTION 3 -->
+
+                <div class="flex gap-4 py-5">
+
+                    <span class="material-symbols-outlined text-green-700">
+                        check_box
+                    </span>
+
+                    <div>
+
+                        <h4 class="font-medium">
+                            Keep cap on
+                        </h4>
+
+                        <p class="text-sm text-gray-600 mt-1">
+                            Leave the plastic cap screwed on the crushed bottle.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DROP-OFF BUTTON -->
+
+                <button class="w-full bg-[#087f35] text-white py-3.5 px-5 rounded-full font-medium border-none">
+
+                    <span class="material-symbols-outlined align-middle text-sm mr-1">
+                        location_on
+                    </span>
+
+                    Find Drop-off Location
+
+                </button>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================================
+     FOOTER
+    ============================================= -->
+
+    <footer class="border-t border-[#c8d1c2] bg-[#edf7e8] px-6 py-10">
+
+        <div class="flex flex-col gap-8 sm:flex-row">
+            <!-- Left side -->
+            <div class="w-1/2">
+                <h2 class="text-xl font-bold">
+                    EcoTrack
+                </h2>
+                <p class="mt-4 text-sm text-gray-600">
+                    © 2026 EcoTrack. Empowering sustainable choices.
+                </p>
+            </div>
+
+            <!-- Right side -->
+            <div class="flex flex-col gap-3  w-1/2">
+                <h3 class="font-semibold text-sm text-[#17251C]">
+                    Quick Links
+                </h3>
+
+                <a href="#" class="text-sm text-gray-600 hover:underline">
+                    Resources
+                </a>
+
+                <a href="#" class="text-sm text-gray-600 hover:underline">
+                    Legal
+                </a>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="../scripts/navbar.js"></script>
+    <script src="../scripts/explore-waste.js"></script>
+
+</body>
+
+</html>

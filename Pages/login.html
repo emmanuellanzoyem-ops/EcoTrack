@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login – EcoTrack</title>
+    <link rel="stylesheet" href="../src/output.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body class="min-h-screen bg-[#e8f5e9] md:bg-white text-gray-900">
+
+    <div class="min-h-screen flex flex-col md:grid md:grid-cols-2">
+
+        <!-- ========== DESKTOP LEFT PANEL ========== -->
+        <div class="hidden md:flex relative min-h-screen items-center justify-center overflow-hidden">
+            <img src="../Assets/Images/login.jpg" alt="Greenhouse"
+                class="absolute inset-0 w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-white/35"></div>
+
+            <div class="relative z-10 text-center px-8">
+                <div class="mx-auto w-20 h-20 rounded-full bg-white shadow-md flex items-center justify-center mb-5">
+                    <span class="material-symbols-outlined text-[#16A34A] text-4xl">eco</span>
+                </div>
+                <h1 class="text-4xl font-bold text-[#17251C] tracking-tight">EcoTrack</h1>
+                <p class="mt-4 text-sm text-gray-700 max-w-xs mx-auto leading-relaxed">
+                    Empowering sustainable choices through precise, data-driven climate tracking.
+                </p>
+            </div>
+        </div>
+
+        <!-- ========== FORM SIDE (mobile full + desktop right) ========== -->
+        <div
+            class="flex-1 flex flex-col items-center justify-center px-5 py-10 md:px-12 md:py-0 bg-[#e8f5e9] md:bg-white">
+
+            <!-- Mobile header -->
+            <div class="md:hidden text-center mb-6">
+                <div class="mx-auto w-14 h-14 rounded-2xl bg-[#dcfce7] flex items-center justify-center mb-3">
+                    <span class="material-symbols-outlined text-[#166534] text-3xl">eco</span>
+                </div>
+                <h1 class="text-2xl font-bold text-[#17251C]">EcoTrack</h1>
+                <p class="text-sm text-gray-600 mt-1">Welcome back!</p>
+            </div>
+
+            <!-- Card -->
+            <div
+                class="w-full max-w-[400px] bg-white rounded-2xl shadow-sm border border-gray-100 p-6 sm:p-8 md:shadow-none md:border-0 md:p-0">
+
+                <!-- Desktop only title -->
+                <div class="hidden md:block mb-8">
+                    <h2 class="text-2xl font-bold text-[#17251C]">Welcome Back</h2>
+                    <p class="text-sm text-gray-500 mt-1">
+                        Log in to your EcoTrack account to continue.
+                    </p>
+                </div>
+
+                <form id="loginForm" class="space-y-4">
+
+                    <!-- Email -->
+                    <div>
+                        <label for="loginEmail" class="block text-sm font-medium text-gray-800 mb-1.5">
+                            <span class="md:hidden">Email</span>
+                            <span class="hidden md:inline">Email Address</span>
+                        </label>
+                        <div class="relative">
+                            <span
+                                class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-[20px]">
+                                mail
+                            </span>
+                            <input id="loginEmail" type="email" required placeholder="you@example.com"
+                                class="w-full rounded-xl border border-gray-200 bg-[#f0fdf4] md:bg-white pl-10 pr-3 py-3 text-sm outline-none focus:border-[#16A34A] focus:ring-1 focus:ring-[#16A34A]" />
+                        </div>
+                    </div>
+
+                    <!-- Password -->
+                    <div>
+                        <div class="flex items-center justify-between mb-1.5">
+                            <label for="loginPassword" class="block text-sm font-medium text-gray-800">
+                                Password
+                            </label>
+                            <!-- Forgot on same row as label (mobile style); also shown below on desktop row -->
+                            <button type="button" id="forgotBtnMobile"
+                                class="md:hidden text-sm text-[#16A34A] font-medium">
+                                Forgot password?
+                            </button>
+                        </div>
+                        <div class="relative">
+                            <span
+                                class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-[20px]">
+                                lock
+                            </span>
+                            <input id="loginPassword" type="password" required placeholder="••••••••"
+                                class="w-full rounded-xl border border-gray-200 bg-[#f0fdf4] md:bg-white pl-10 pr-10 py-3 text-sm outline-none focus:border-[#16A34A] focus:ring-1 focus:ring-[#16A34A]" />
+                            <button type="button" id="togglePassword"
+                                class="absolute right-2 top-1/2 -translate-y-1/2 text-gray-400 p-1">
+                                <span class="material-symbols-outlined text-[20px]"
+                                    id="togglePasswordIcon">visibility</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Remember + Forgot (desktop) -->
+                    <div class="flex items-center justify-between text-sm">
+                        <label class="flex items-center gap-2 text-gray-600 cursor-pointer">
+                            <input type="checkbox" id="rememberMe" class="rounded border-gray-300 text-[#16A34A]" />
+                            <span class="hidden md:inline">Remember me</span>
+                            <span class="md:hidden text-xs">Remember me</span>
+                        </label>
+                        <button type="button" id="forgotBtn"
+                            class="hidden md:inline text-[#16A34A] font-medium hover:underline">
+                            Forgot password?
+                        </button>
+                    </div>
+
+                    <!-- Log In -->
+                    <button type="submit"
+                        class="w-full bg-[#16A34A] hover:bg-[#166534] text-white font-semibold py-3.5 rounded-xl text-sm transition mt-2">
+                        Log In
+                    </button>
+                </form>
+
+                <!-- Divider -->
+                <div class="flex items-center gap-3 my-6">
+                    <div class="flex-1 h-px bg-gray-200"></div>
+                    <span class="text-xs text-gray-400 whitespace-nowrap">Or continue with</span>
+                    <div class="flex-1 h-px bg-gray-200"></div>
+                </div>
+
+                <!-- Google -->
+                <button type="button" id="googleBtn"
+                    class="w-full flex items-center justify-center gap-2 border border-gray-200 md:border-gray-200 bg-[#dcfce7] md:bg-white hover:bg-gray-50 text-gray-800 font-medium py-3 rounded-xl text-sm transition">
+                    <!-- Simple G mark -->
+                    <span
+                        class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-white text-xs font-bold text-[#ea4335] border border-gray-200">
+                        G
+                    </span>
+                    <span class="hidden md:inline">Continue with Google</span>
+                    <span class="md:hidden text-[#166534] font-semibold tracking-wide">GOOGLE Google</span>
+                </button>
+
+                <!-- Sign up -->
+                <p class="text-center text-sm text-gray-600 mt-6">
+                    <span class="hidden md:inline">Don't have an account? </span>
+                    <span class="md:hidden">New to EcoTrack? </span>
+                    <button type="button" id="signUpBtn" class="text-[#16A34A] font-semibold hover:underline">
+                        <span class="hidden md:inline">Sign up</span>
+                        <span class="md:hidden">Sign Up</span>
+                    </button>
+                </p>
+
+                <p class="text-center text-xs mt-4">
+                    <a href="../index.html" class="text-gray-500 hover:text-[#16A34A]">← Back to Home</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../scripts/login.js"></script>
+</body>
+
+</html>
